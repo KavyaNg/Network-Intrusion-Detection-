@@ -18,6 +18,7 @@ Snort	One of the most popular open-source NIDS by Cisco; performs real-time traf
 Suricata	Advanced intrusion detection and prevention system supporting multi-threading and modern protocols.
 Zeek (formerly Bro)	A network analysis framework for deep inspection of network traffic and custom scripting for detection.
 Security Onion	A Linux distro for network security monitoring, including IDS/IPS, full packet capture, and log management.
+
 🧩 2. Code Repositories for IDS Implementations
 
 Some GitHub repositories contain code for:
